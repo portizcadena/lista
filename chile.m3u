@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:102, Canal 13 #EXTVLCOPT:network-caching=1000
+http://myultratv.com:8080/963404630tv/85px2w/49
 #EXTINF:-2 tvg-id="Mega" tvg-name="ZCL• Mega" group-title="→ ZAPPING CHILE ←",CL• Mega (HD)
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 #https://unlimited2-cl-isp.dps.live/mega/mega.smil/mega/livestream0/chunks.m3u8?nimblesessionid=380814626&WebM3UCL
@@ -10,8 +12,6 @@ http://myultratv.com:8080/963404630tv/85px2w/35
 https://jireh-14-hls-video-cl-isp.dps.live/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist_1000.m3u8?WebM3UCL=&dpssid=b24146426046a809793f13ca&sid=ba5t1l1xb213242877696a809793f13c9&ndvc=1
 #EXTINF:24,Canal 3 Impresionante (480p)
 https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
-#EXTINF:102, Canal 13 #EXTVLCOPT:network-caching=1000
-http://myultratv.com:8080/963404630tv/85px2w/49
 #https://m3u.cl/channel/c13.php?PlaylistM3UCL
 #https://dai.google.com/linear/hls/pa/event/nthipJzGQY-A-N0t6xCZhA/stream/b8118948-bf65-41fc-b00a-e2e3157d40bb:SCL2/variant/c9b67689654a63823f9a27576352630a/bandwidth/1095600.m3u8
 #EXTINF:-1 tvg-id="lared.cl" tvg-name="CL• LA RED (HD) »1«" tvg-logo="https://i.postimg.cc/C18V7TvX/Emblema-de-La-Red.png" group-title="→ CHILE ←",CL• LA RED (HD) »1«
