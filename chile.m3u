@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1,Avengers: Doomsday (2026) CAM
+http://myultratv.com:8080/movie/963404630tv/85px2w/288982.mp4
+#EXTINF:-1,Digger (2026)
+http://myultratv.com:8080/movie/963404630tv/85px2w/288944.mp4
+#EXTINF:-1,Duna: Parte tres (2026) CAM
+http://myultratv.com:8080/movie/963404630tv/85px2w/288994.mp4
 #EXTINF:102, Canal 13 #EXTVLCOPT:network-caching=1000
 http://myultratv.com:8080/963404630tv/85px2w/49
 #EXTINF:-2 tvg-id="Mega" tvg-name="ZCL• Mega" group-title="→ ZAPPING CHILE ←",CL• Mega (HD)
